@@ -40,7 +40,8 @@ nav a:hover{color:var(--teal)}nav a[aria-current]{background:var(--teal);color:v
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(44px,6.6vw,84px);letter-spacing:-.025em}
 .hero .lead{font-size:clamp(18px,1.7vw,21px);margin:20px 0 28px;max-width:34em}
-.hero .open{font-weight:600;margin:-10px 0 26px}
+.pill{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;padding:7px 16px;border:1px solid var(--line);border-radius:20px;background:var(--ink2);color:var(--text);font-weight:600;font-size:15px;text-decoration:none}.pill:hover{border-color:var(--teal)}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--teal);animation:pulse 2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 #2dd4bf88}80%,100%{box-shadow:0 0 0 9px #2dd4bf00}}
 .scan{position:relative;background:#000;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
 .scan canvas{display:block;width:100%;aspect-ratio:1/.86;touch-action:none;cursor:crosshair}
 .panel{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;padding:14px 18px 16px;background:var(--ink2)}
@@ -80,9 +81,9 @@ nav a:hover{color:var(--teal)}nav a[aria-current]{background:var(--teal);color:v
 <main>
 <section class="hero" id="home"><div class="in">
   <div>
+    <a class="pill" href="#contact"><i aria-hidden="true"></i>Open to new opportunities</a>
     <h1>Aravind Sridhar</h1>
     <p class="lead">I build machine learning and generative AI for healthcare, and get it into production. Currently on the ML &amp; AI team at athenahealth in Chennai.</p>
-    <p class="open">I'm actively looking for new opportunities. <a href="#contact">Get in touch</a></p>
     <div class="row"><a class="btn on" href="#experience">See my work</a><a class="btn" href="https://github.com/Aravind-Sridhar">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aravindsridhar30">LinkedIn</a></div>
   </div>
   <div>
