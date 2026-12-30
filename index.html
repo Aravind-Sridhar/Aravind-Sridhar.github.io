@@ -5,7 +5,7 @@
 <title>Aravind Sridhar</title>
 <meta name="description" content="Aravind Sridhar builds production machine learning and generative AI for healthcare in Chennai.">
 <meta property="og:title" content="Aravind Sridhar, AI/ML engineer in healthcare">
-<meta property="og:description" content="Production machine learning, computer vision and generative AI. Find what glows and see how you score.">
+<meta property="og:description" content="Production machine learning, computer vision and generative AI. Play a different demo on every visit.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a1523">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1523'/%3E%3Cpath d='M3 18h7l3-10 5 17 3-7h8' fill='none' stroke='%232dd4bf' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -45,7 +45,34 @@ nav a:hover{color:var(--teal)}nav a[aria-current]{background:var(--teal);color:v
 .panel{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;padding:14px 18px 16px;background:var(--ink2)}
 .panel p{flex:1 1 230px;font-size:16px;line-height:1.45}.panel b{color:var(--coral)}.panel i{font-style:normal;color:var(--teal);font-weight:600}
 .fine{font-size:14px;color:var(--soft);margin-top:12px;line-height:1.5}
-.scan canvas{cursor:none}
+[data-demo=lamp] canvas{cursor:none}
+[data-demo=appeals] canvas{touch-action:pan-y;cursor:ew-resize}
+[data-demo=layers] canvas{aspect-ratio:1/.7;touch-action:auto;cursor:default}.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:12px 18px 2px;background:var(--ink2)}
+.picks button{min-height:44px;border:2px solid #3d6a8d;border-radius:12px;background:#16364f;color:var(--text);font:600 15px "Red Hat Text",sans-serif;cursor:pointer;padding:0 4px}.picks button:hover{border-color:var(--text)}
+.picks .yes{background:var(--teal);border-color:var(--teal);color:var(--ink)}.picks .bad{border-color:var(--coral);color:var(--coral)}
+.net{position:relative}.net canvas{aspect-ratio:1/1;touch-action:auto;cursor:default}
+.net button{position:absolute;left:50%;transform:translate(-50%,-50%);min-height:44px;padding:0 14px;border-radius:22px;border:2px dashed #4d7596;background:#0f2436;color:var(--text);font:600 15px "Red Hat Text",sans-serif;cursor:pointer;white-space:nowrap}
+@media(max-width:480px){.net button{min-height:36px;padding:0 12px;font-size:14px}}
+.net button:hover{border-color:var(--text)}.net button[aria-pressed=true]{background:var(--teal);border:2px solid var(--teal);color:var(--ink)}
+[data-demo=drift] canvas{aspect-ratio:1/.72;touch-action:auto;cursor:default}
+.map{position:relative;aspect-ratio:1/1.06;background:radial-gradient(circle at 50% 0,#143350,#071019 72%)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.ask{position:absolute;left:4%;right:4%;top:3.5%;min-height:13%;display:grid;place-items:center;text-align:center;padding:6px 14px;border-radius:28px;background:var(--coral);color:var(--ink);font:800 clamp(16px,1.7vw,20px)/1.2 "Red Hat Display",sans-serif}
+.map button{position:absolute;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #3d6a8d;background:#16364f;color:var(--text);font:600 clamp(13px,1.25vw,16px)/1.2 "Red Hat Text",sans-serif;padding:4px;cursor:pointer;transition:background .25s,border-color .25s,opacity .25s}
+.map button:hover{border-color:var(--text)}.map button[aria-pressed=true]{background:#6b3a3a;border-color:var(--coral)}
+.map .yes{background:var(--teal)!important;border-color:var(--teal)!important;color:var(--ink)}.map .no{background:#0d2234;border-color:#1f3b52;color:#7f9bb0}.map .wrong{border-style:dashed}
+[data-demo=window] canvas{aspect-ratio:1/.8;touch-action:manipulation}.dials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding:12px 18px 4px;background:var(--ink2)}
+.dials label{font-weight:600;font-size:15px}.dials output{color:var(--teal);float:right}.dials input{display:block;width:100%;height:36px;margin:0;accent-color:var(--teal)}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;padding:14px 18px 18px;background:#071019}
+.quad figure{margin:0}.quad figcaption{font-weight:600;font-size:15px;margin-bottom:6px;color:var(--soft)}
+.quad canvas{display:block;width:100%;aspect-ratio:1;border-radius:10px;touch-action:auto;cursor:default;image-rendering:pixelated}
+.kern{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;aspect-ratio:1}
+.kern button{border:0;border-radius:10px;background:#29435a;color:var(--text);font:800 clamp(20px,2.4vw,30px) "Red Hat Display",sans-serif;cursor:pointer;padding:0}
+.kern [data-v="1"]{background:var(--teal);color:var(--ink)}.kern [data-v="-1"]{background:var(--coral);color:var(--ink)}
+@media(min-width:821px){.quad{padding-inline:clamp(18px,4vw,64px)}}
+[data-demo=line] canvas{cursor:ns-resize}
+[data-demo=stack] canvas{touch-action:auto;cursor:default}[data-demo=stack] .panel p{flex-basis:100%;min-height:2.9em}[data-demo=stack] .panel .row{width:100%}
+.more{margin-top:6px;padding:10px 0;border:0;background:none;color:var(--teal);font:600 16px "Red Hat Text",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 @media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .lead{margin:14px 0 20px}}
 </style>
 <nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
@@ -57,11 +84,9 @@ nav a:hover{color:var(--teal)}nav a[aria-current]{background:var(--teal);color:v
     <div class="row"><a class="btn on" href="#experience">See my work</a><a class="btn" href="https://github.com/Aravind-Sridhar">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aravindsridhar30">LinkedIn</a></div>
   </div>
   <div>
-    <div class="scan">
-      <canvas id="scan" tabindex="0" role="application" aria-label="Skin illustration with a movable violet lamp. Arrow keys move the lamp, Enter marks a spot."></canvas>
-      <div class="panel"><p id="say" aria-live="polite">Some bacteria glow under violet light. Move the lamp and tap whatever glows. There are 5 patches.</p><button class="btn" id="act" type="button">Show them all</button></div>
-    </div>
-    <p class="fine">A drawn illustration, not a patient photo or a diagnostic tool. At Adiuvo I built <a href="#experience">computer vision for a clinical imaging product</a>.</p>
+    <div class="scan" id="demo"></div>
+    <p class="fine" id="note"></p>
+    <button class="more" id="more" type="button">Try another demo</button>
   </div>
 </div></section>
 
@@ -157,6 +182,7 @@ footer{padding-block:28px;color:var(--soft);font-size:15px}
 </main>
 <footer><div class="in">Aravind Sridhar, Chennai</div></footer>
 
+<script src="demos.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -167,58 +193,14 @@ let ln='',dt='';
 L.forEach(([x,ys],i)=>ys.forEach(y=>{dt+=`<circle cx="${x}" cy="${y}" r="8"/>`;(L[i+1]?.[1]||[]).forEach(z=>ln+=`<path d="M${x} ${y}L${L[i+1][0]} ${z}"/>`)}));
 $('net').innerHTML=ln;$('dots').innerHTML=dt;
 
-/* Violet lamp. Two drawings of the same skin: room light, and violet light seen only inside the lamp. */
-const H=.86,N=480,M=Math.round(N*H),R=.17;
-const SPOTS=[[.34,.33,.05,0],[.66,.27,.036,1],[.585,.55,.062,0],[.27,.6,.034,1],[.79,.62,.04,0]]; /* x, y, size, 0 red or 1 cyan */
-const SPECK=[[.45,.45,.017],[.71,.44,.021],[.17,.3,.016],[.45,.72,.018]]; /* ordinary dark marks */
-const edge=(s,t)=>s[2]*(1+.2*Math.sin(3*t+s[0]*40)+.12*Math.sin(5*t+s[1]*60)+.06*Math.sin(9*t));
-const off=(s,x,y)=>Math.hypot(x-s[0],y-s[1])-edge(s,Math.atan2(y-s[1],x-s[0]));
-const make=f=>{const c=document.createElement('canvas');c.width=N;c.height=M;const g=c.getContext('2d'),im=g.createImageData(N,M);let s=9;
-  for(let j=0;j<M;j++)for(let i=0;i<N;i++){s=s*16807%2147483647;const p=(j*N+i)*4,v=f(i/N,j/N,s/2147483647-.5);im.data[p]=v[0];im.data[p+1]=v[1];im.data[p+2]=v[2];im.data[p+3]=255}
-  g.putImageData(im,0,0);return c};
-const mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k),soft=(d,w)=>1/(1+Math.exp(d/w));
-const bed=(x,y)=>{const a=Math.atan2(y-.45,x-.49);return Math.hypot((x-.49)/1.35,y-.45)-.2*(1+.07*Math.sin(3*a+1)+.05*Math.sin(5*a))};
-const fold=(x,y)=>Math.sin(x*46+4*Math.sin(y*13))*Math.sin(y*52+4*Math.sin(x*11));
-const room=make((x,y,n)=>{const b=bed(x,y);let c=mix([176,122,92],[150,99,74],y);c=c.map(v=>v+fold(x,y)*4+n*9);
-  c=mix(c,[196,124,104],soft(b-.035,.014)*.7);c=mix(c,[186,92,84],soft(b,.006));c=mix(c,[205,122,108],soft(b+.09+.02*Math.sin(x*30),.02)*.55);
-  SPECK.forEach(s=>c=mix(c,[92,52,44],soft(off(s,x,y),.003)*.75));return c});
-const violet=make((x,y,n)=>{const b=bed(x,y);let c=[24,66,74].map(v=>v+fold(x,y)*6+n*12);c=mix(c,[58,112,88],soft(Math.abs(b)-.012,.006)*.6);c=mix(c,[26,22,62],soft(b,.008)*.85);
-  SPOTS.forEach(s=>{const d=off(s,x,y),q=s[3]?[70,235,255]:[255,58,72];c=mix(c,q,soft(d-.012,.014)*.5);c=mix(c,q.map(v=>Math.min(255,v+22+n*50)),soft(d,.004)*.9)});return c});
-const cv=$('scan'),cx=cv.getContext('2d');
-let S=1,lamp=[.3,.36],found=[],miss=[],all=false,down=null;
-const line=(s,c,w)=>{cx.beginPath();for(let k=0;k<=60;k++){const t=k/60*6.2832,r=edge(s,t)+.008;cx.lineTo((s[0]+r*Math.cos(t))*S,(s[1]+r*Math.sin(t))*S)}cx.closePath();cx.strokeStyle=c;cx.lineWidth=w;cx.stroke()};
-function paint(){
-  const h=S*H;cx.drawImage(room,0,0,S,h);
-  if(!all){cx.fillStyle='#0a152366';cx.fillRect(0,0,S,h)}
-  cx.save();cx.beginPath();
-  if(all)cx.rect(0,0,S,h);else{cx.arc(lamp[0]*S,lamp[1]*S,R*S,0,7)}
-  cx.clip();cx.drawImage(violet,0,0,S,h);
-  if(!all){const g=cx.createRadialGradient(lamp[0]*S,lamp[1]*S,0,lamp[0]*S,lamp[1]*S,R*S);g.addColorStop(0,'#8b5cff22');g.addColorStop(.7,'#5a32d022');g.addColorStop(1,'#1b0f55cc');cx.fillStyle=g;cx.fillRect(0,0,S,h)}
-  cx.restore();
-  if(!all){cx.strokeStyle='#b9a2ff';cx.lineWidth=3;cx.beginPath();cx.arc(lamp[0]*S,lamp[1]*S,R*S,0,7);cx.stroke();cx.fillStyle='#fff';cx.beginPath();cx.arc(lamp[0]*S,lamp[1]*S,2.5,0,7);cx.fill()}
-  (all?SPOTS:found).forEach(s=>{line(s,'#0a1523',5.5);line(s,'#2dd4bf',3)});
-  cx.lineCap='round';miss.forEach(([x,y])=>{for(const[c,w]of[['#0a1523',7],['#ff8a73',3.5]]){cx.strokeStyle=c;cx.lineWidth=w;cx.beginPath();cx.moveTo(x*S-7,y*S-7);cx.lineTo(x*S+7,y*S+7);cx.moveTo(x*S+7,y*S-7);cx.lineTo(x*S-7,y*S+7);cx.stroke()}});
-}
-const say=(a,b,c)=>{const e=$('say');e.textContent=a;if(b){const s=document.createElement('b');s.textContent=b;e.append(s,c||'')}};
-const START=$('say').textContent,extra=()=>miss.length?` with ${miss.length} false alarm${miss.length>1?'s':''}`:' with no false alarms';
-function finish(){all=true;$('act').textContent='Start again';paint()}
-function mark(x,y){
-  if(all)return;const s=SPOTS.find(s=>off(s,x,y)<.018);
-  if(s){if(!found.includes(s))found.push(s);
-    if(found.length===SPOTS.length){say('You found ','all 5'+extra(),'. Red usually comes from porphyrins, cyan from Pseudomonas. A segmentation model learns to outline both.');return finish()}
-    say('Found ',found.length+' of 5',s[3]?'. Cyan is typical of Pseudomonas.':'. Many bacteria glow red because they make porphyrins.')}
-  else{miss.push([x,y]);say(SPECK.some(s=>off(s,x,y)<.02)?"That dark mark doesn't glow, so it's a false alarm.":'Nothing glows there. Tap the bright red or cyan patches.')}
-  paint();
-}
-const at=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.width]};
-cv.addEventListener('pointerdown',e=>{if(e.button)return;down=[e.clientX,e.clientY];try{cv.setPointerCapture(e.pointerId)}catch{}});
-cv.addEventListener('pointermove',e=>{if(all||e.pointerType!=='mouse'&&!down)return;if(down&&e.pointerType!=='mouse'&&Math.hypot(e.clientX-down[0],e.clientY-down[1])<8&&!down[2])return;if(down)down[2]=Math.hypot(e.clientX-down[0],e.clientY-down[1])>8||down[2];lamp=at(e);paint()});
-cv.addEventListener('pointerup',e=>{if(down&&!down[2]){const p=at(e);if(e.pointerType==='mouse')lamp=p;mark(...p)}down=null});
-cv.addEventListener('pointercancel',()=>down=null);
-cv.addEventListener('keydown',e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d){e.preventDefault();lamp=[Math.max(0,Math.min(1,lamp[0]+d[0]*.025)),Math.max(0,Math.min(H,lamp[1]+d[1]*.025))];paint()}else if(e.key==='Enter')mark(...lamp)});
-$('act').addEventListener('click',()=>{if(all){all=false;found=[];miss=[];lamp=[.3,.36];$('act').textContent='Show them all';say(START);return paint()}say('This is the whole patch under violet light, with each glowing area outlined the way a segmentation model would.');miss=[];finish()});
-const fit=()=>{const w=cv.clientWidth,d=Math.min(2,devicePixelRatio||1);if(!w)return;S=w;cv.width=w*d;cv.height=w*H*d;cx.setTransform(d,0,0,d,0,0);paint()};
-const ro=new ResizeObserver(fit);ro.observe(cv);
+/* Opening demo: the next one in ORDER on each visit. Add ?demo=unet to a link to open a specific one. */
+let now;
+const mount=k=>{now=k;const d=DEMOS[k];$('demo').dataset.demo=k;$('demo').innerHTML=d.stage;$('note').innerHTML=d.note;d.start($);try{localStorage.setItem('demo',k)}catch{}};
+const after=k=>ORDER[(ORDER.indexOf(k)+1)%ORDER.length];
+let last;try{last=localStorage.getItem('demo')}catch{last=ORDER[Math.floor(Math.random()*ORDER.length)]}
+const asked=new URLSearchParams(location.search).get('demo');
+mount(ORDER.includes(asked)?asked:after(last));
+$('more').addEventListener('click',()=>mount(after(now)));
 
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('aravindsri30@gmail.com');b.textContent='Email copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2500)});
 
